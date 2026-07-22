@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.Dapture/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Secrets and local config
+*.keystore
+*.jks
+secrets.properties
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Room schema exports are committed; temp exports are not
+**/schemas/*.tmp
+
+# Backup test artifacts
+*.localdesk.backup
+*.localdesk.backup.tmp
+
+# Logs
+*.log
